@@ -14,7 +14,7 @@ My rule for a video agent is simple. **Keep the shots that work.** If a subtitle
 
 ## Open source
 
-[**reuse-bundles**](https://github.com/zhaoyun-hangzhou/reuse-bundles) · A starter workspace for AI agents and a visual verification kit I reuse across projects.
+[**reuse-bundles**](https://github.com/YunZhaoAI/reuse-bundles) · A starter workspace for AI agents and a visual verification kit I reuse across projects.
 
 <details>
 <summary>中文介绍</summary>
